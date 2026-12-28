@@ -49,8 +49,8 @@ public class SentimentAnalyzer {
     public static void main(String[] args) {
         SentimentAnalyzer analyzer = new SentimentAnalyzer();
 
-        String inputFilePath = "store_feedback.txt";
-        String outputFilePath = "sentiment_feedback_output.txt";
+        String inputFilePath = "C:\\Workarea\\JAVA\\customer-service-platform\\customer-service-platform\\src\\main\\resources\\store_feedback.txt";
+        String outputFilePath = "C:\\Workarea\\JAVA\\customer-service-platform\\customer-service-platform\\src\\main\\resources\\sentiment_feedback_output.txt";
 
         try {
             System.out.println("Starting sentiment analysis...");
